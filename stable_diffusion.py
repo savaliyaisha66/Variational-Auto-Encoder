@@ -1,7 +1,7 @@
 # Savaliya, Isha Ghanshyambhai
-# 1002_216_305
-# 2025_11_17
-# Assignment_05_01
+
+
+
 # ==============================================
 # Stable Diffusion — Implementation 
 # Source: StableDiffusion.ipynb

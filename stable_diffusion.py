@@ -6,11 +6,6 @@
 # Stable Diffusion — Implementation 
 # Source: StableDiffusion.ipynb
 # Source blog post: https://dzdata.medium.com/intro-to-diffusion-model-part-1-29fe7724c043
-# ----------------------------------------------
-# Notes:
-#  - This file is converted to .py file by Abhijit Challapalli under the guidance of Instructor Dr. Farhad Kamangar 
-#  - for the purpose of class Assignment CSE 5368 Neural Networks - Fall 2025
-# ==============================================
 
 import numpy as np
 import matplotlib.pyplot as plt
